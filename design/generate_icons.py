@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-# 从 design/ic_launcher_source.png 生成 Android 各密度启动图标。
-# 用法：把 1024x1024（或更大正方形）原图放到 design/ic_launcher_source.png，
-# 然后执行：python3 design/generate_icons.py
+# 【历史脚本】早期位图图标生成器：从 design/ic_launcher_source.png 生成
+# Android 各密度 mipmap PNG。当前版本 App 已改用矢量图标
+# app/src/main/res/drawable/ic_launcher.xml，不再需要本脚本生成 mipmap。
+# 本脚本与 design/ 下的 PNG 仅作为原始设计稿留档，保留供参考。
+# 用法（如需重新生成位图）：把 1024x1024（或更大正方形）原图放到
+# design/ic_launcher_source.png，然后执行：python3 design/generate_icons.py
 import os
 from PIL import Image
 
