@@ -1,0 +1,26 @@
+# Gradle / Android 构建产物
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.idsig
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名材料（严禁入库）
+keystore.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# 日志 / 临时文件
+*.log
+*.hprof
+tmp/
