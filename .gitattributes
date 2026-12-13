@@ -1,0 +1,19 @@
+# GitHub 语言统计：本项目主体是 Android Java + XML 资源，
+# design/ 下的 Python 仅为图标生成辅助脚本，不计入主语言。
+design/generate_icons.py linguist-documentation=true
+
+# 设计稿位图与二进制资源不参与语言统计
+design/*.png linguist-documentation=true
+*.png linguist-documentation=true
+*.jpg linguist-documentation=true
+*.jks linguist-detectable=false
+*.keystore linguist-detectable=false
+
+# 统一文本换行（可选，避免 Windows 上传后 CRLF 混乱）
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jks binary
+*.keystore binary
+*.apk binary
+*.aab binary
